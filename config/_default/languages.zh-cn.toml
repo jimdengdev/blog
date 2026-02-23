@@ -1,0 +1,21 @@
+languageCode = "zh-cn"
+languageName = "简体中文"
+weight = 9
+title = "Jim Deng"
+
+[params]
+  displayName = "简体中文"
+  isoCode = "zh-cn"
+  rtl = false
+  dateFormat = "2006-01-02"
+  logo = "img/blowfish_logo_transparent.png"
+  description = "一个强大、轻量级的 Hugo 主题。"
+
+[params.author]
+  name = "Jim Deng"
+  image = "img/avatar.jpg"
+  headline = "大厂后台工程师 | AI应用开发从业者"
+  links = [
+    { github = "https://github.com/jimdengdev" },
+    { email = "mailto:dev@jimdeng.com" },
+  ]
