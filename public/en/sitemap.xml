@@ -3,223 +3,223 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://jimdeng.com/en/authors/</loc>
+    <loc>http://localhost:1313/en/authors/</loc>
     <lastmod>2024-09-07T23:43:34+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="https://jimdeng.com/authors/"
+      href="http://localhost:1313/authors/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://jimdeng.com/en/authors/"
+      href="http://localhost:1313/en/authors/"
     />
   </url>
   <url>
-    <loc>https://jimdeng.com/en/categories/</loc>
+    <loc>http://localhost:1313/en/categories/</loc>
     <lastmod>2024-09-07T23:43:34+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="https://jimdeng.com/categories/"
+      href="http://localhost:1313/categories/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://jimdeng.com/en/categories/"
+      href="http://localhost:1313/en/categories/"
     />
   </url>
   <url>
-    <loc>https://jimdeng.com/en/posts/%E5%89%91%E6%8C%87offer/%E5%89%91%E6%8C%87offergo%E7%89%88%E6%9C%AC-%E6%95%B0%E7%BB%84/</loc>
+    <loc>http://localhost:1313/en/posts/%E5%89%91%E6%8C%87offer/%E5%89%91%E6%8C%87offergo%E7%89%88%E6%9C%AC-%E6%95%B0%E7%BB%84/</loc>
     <lastmod>2024-09-07T23:43:34+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="https://jimdeng.com/posts/%E5%89%91%E6%8C%87offer/%E5%89%91%E6%8C%87offergo%E7%89%88%E6%9C%AC-%E6%95%B0%E7%BB%84/"
+      href="http://localhost:1313/posts/%E5%89%91%E6%8C%87offer/%E5%89%91%E6%8C%87offergo%E7%89%88%E6%9C%AC-%E6%95%B0%E7%BB%84/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://jimdeng.com/en/posts/%E5%89%91%E6%8C%87offer/%E5%89%91%E6%8C%87offergo%E7%89%88%E6%9C%AC-%E6%95%B0%E7%BB%84/"
+      href="http://localhost:1313/en/posts/%E5%89%91%E6%8C%87offer/%E5%89%91%E6%8C%87offergo%E7%89%88%E6%9C%AC-%E6%95%B0%E7%BB%84/"
     />
   </url>
   <url>
-    <loc>https://jimdeng.com/en/tags/go%E8%AF%AD%E8%A8%80/</loc>
+    <loc>http://localhost:1313/en/tags/go%E8%AF%AD%E8%A8%80/</loc>
     <lastmod>2024-09-07T23:43:34+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="https://jimdeng.com/tags/go%E8%AF%AD%E8%A8%80/"
+      href="http://localhost:1313/tags/go%E8%AF%AD%E8%A8%80/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://jimdeng.com/en/tags/go%E8%AF%AD%E8%A8%80/"
+      href="http://localhost:1313/en/tags/go%E8%AF%AD%E8%A8%80/"
     />
   </url>
   <url>
-    <loc>https://jimdeng.com/en/</loc>
+    <loc>http://localhost:1313/en/</loc>
     <lastmod>2024-09-07T23:43:34+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="https://jimdeng.com/"
+      href="http://localhost:1313/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://jimdeng.com/en/"
+      href="http://localhost:1313/en/"
     />
   </url>
   <url>
-    <loc>https://jimdeng.com/en/authors/jimdeng/</loc>
+    <loc>http://localhost:1313/en/authors/jimdeng/</loc>
     <lastmod>2024-09-07T23:43:34+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="https://jimdeng.com/authors/jimdeng/"
+      href="http://localhost:1313/authors/jimdeng/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://jimdeng.com/en/authors/jimdeng/"
+      href="http://localhost:1313/en/authors/jimdeng/"
     />
   </url>
   <url>
-    <loc>https://jimdeng.com/en/posts/</loc>
+    <loc>http://localhost:1313/en/posts/</loc>
     <lastmod>2024-09-07T23:43:34+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="https://jimdeng.com/posts/"
+      href="http://localhost:1313/posts/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://jimdeng.com/en/posts/"
+      href="http://localhost:1313/en/posts/"
     />
   </url>
   <url>
-    <loc>https://jimdeng.com/en/series/</loc>
+    <loc>http://localhost:1313/en/series/</loc>
     <lastmod>2024-09-07T23:43:34+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="https://jimdeng.com/series/"
+      href="http://localhost:1313/series/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://jimdeng.com/en/series/"
+      href="http://localhost:1313/en/series/"
     />
   </url>
   <url>
-    <loc>https://jimdeng.com/en/tags/</loc>
+    <loc>http://localhost:1313/en/tags/</loc>
     <lastmod>2024-09-07T23:43:34+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="https://jimdeng.com/tags/"
+      href="http://localhost:1313/tags/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://jimdeng.com/en/tags/"
+      href="http://localhost:1313/en/tags/"
     />
   </url>
   <url>
-    <loc>https://jimdeng.com/en/series/%E5%89%91%E6%8C%87offer/</loc>
+    <loc>http://localhost:1313/en/series/%E5%89%91%E6%8C%87offer/</loc>
     <lastmod>2024-09-07T23:43:34+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="https://jimdeng.com/series/%E5%89%91%E6%8C%87offer/"
+      href="http://localhost:1313/series/%E5%89%91%E6%8C%87offer/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://jimdeng.com/en/series/%E5%89%91%E6%8C%87offer/"
+      href="http://localhost:1313/en/series/%E5%89%91%E6%8C%87offer/"
     />
   </url>
   <url>
-    <loc>https://jimdeng.com/en/tags/%E6%95%B0%E7%BB%84/</loc>
+    <loc>http://localhost:1313/en/tags/%E6%95%B0%E7%BB%84/</loc>
     <lastmod>2024-09-07T23:43:34+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="https://jimdeng.com/tags/%E6%95%B0%E7%BB%84/"
+      href="http://localhost:1313/tags/%E6%95%B0%E7%BB%84/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://jimdeng.com/en/tags/%E6%95%B0%E7%BB%84/"
+      href="http://localhost:1313/en/tags/%E6%95%B0%E7%BB%84/"
     />
   </url>
   <url>
-    <loc>https://jimdeng.com/en/categories/%E7%AE%97%E6%B3%95/</loc>
+    <loc>http://localhost:1313/en/categories/%E7%AE%97%E6%B3%95/</loc>
     <lastmod>2024-09-07T23:43:34+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="https://jimdeng.com/categories/%E7%AE%97%E6%B3%95/"
+      href="http://localhost:1313/categories/%E7%AE%97%E6%B3%95/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://jimdeng.com/en/categories/%E7%AE%97%E6%B3%95/"
+      href="http://localhost:1313/en/categories/%E7%AE%97%E6%B3%95/"
     />
   </url>
   <url>
-    <loc>https://jimdeng.com/en/categories/live/</loc>
+    <loc>http://localhost:1313/en/categories/live/</loc>
     <lastmod>2024-09-07T00:55:01+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://jimdeng.com/en/tags/tag-1/</loc>
+    <loc>http://localhost:1313/en/tags/tag-1/</loc>
     <lastmod>2024-09-07T00:55:01+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://jimdeng.com/en/posts/zhibo/</loc>
+    <loc>http://localhost:1313/en/posts/zhibo/</loc>
     <lastmod>2024-09-07T00:55:01+08:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="zh-cn"
-      href="https://jimdeng.com/posts/zhibo/"
+      href="http://localhost:1313/posts/zhibo/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="https://jimdeng.com/en/posts/zhibo/"
+      href="http://localhost:1313/en/posts/zhibo/"
     />
   </url>
 </urlset>
