@@ -8,7 +8,7 @@ title = "Jim Deng"
   isoCode = "zh-cn"
   rtl = false
   dateFormat = "2006-01-02"
-  logo = "img/blowfish_logo_transparent.png"
+  logo = "img/favicon-96x96.png"
   description = "一个强大、轻量级的 Hugo 主题。"
 
 [params.author]

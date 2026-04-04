@@ -1,0 +1,16 @@
+{{/* Twikoo Comment System */}}
+{{/* https://twikoo.js.org/ */}}
+
+{{ $twikoo := site.Params.twikoo }}
+{{ if $twikoo.enable }}
+<div id="tcomment"></div>
+<script src="https://cdn.staticfile.net/twikoo/{{ $twikoo.version | default "1.6.41" }}/twikoo.all.min.js"></script>
+<script>
+  twikoo.init({
+    envId: '{{ $twikoo.envId }}',
+    el: '#tcomment',
+    {{ with $twikoo.region }}region: '{{ . }}',{{ end }}
+    {{ with $twikoo.lang }}lang: '{{ . }}',{{ end }}
+  })
+</script>
+{{ end }}

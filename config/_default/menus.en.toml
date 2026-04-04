@@ -27,13 +27,13 @@
 [[main]]
  name = "Dev Tools"
  parent = "Treasure"
- pageRef = "posts"
+ pageRef = "treasure"
  weight = 30
 
 [[main]]
  name = "AI Tools"
  parent = "Treasure"
- pageRef = "posts"
+ pageRef = "treasure"
  weight = 40
 
 [[main]]
@@ -87,7 +87,7 @@
 [[main]]
   identifier = "github"
   pre = "github"
-  url = "https://github.com/nunocoracao/blowfish"
+  url = "https://github.com/jimdengdev"
   weight = 400
 
 

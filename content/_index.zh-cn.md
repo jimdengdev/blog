@@ -1,29 +1,6 @@
 ---
-title: "欢迎来到 Blowfish! :tada:"
-description: "此页面是使用 Hugo 的 Blowfish 主题搭建的"
+title: "Jim Deng 的博客"
+description: "后端工程师 | AI 应用从业者 — 分享后端技术与 AI 应用开发的实践和思考"
 ---
 
-
-<div class="flex px-4 py-2 mb-8 text-base rounded-md bg-primary-100 dark:bg-primary-900">
-  <span class="flex items-center pe-3 text-primary-400">
-    {{< icon "triangle-exclamation" >}}
-  </span>
-  <span class="flex items-center justify-between grow dark:text-neutral-300">
-    <span class="prose dark:prose-invert"> 这是 <code id="layout">background</code> 的样式示例。</span>
-    <button
-      id="switch-layout-button"
-      class="px-4 mx-[3px] !text-neutral !no-underline rounded-md bg-primary-600 hover:!bg-primary-500 dark:bg-primary-800 dark:hover:!bg-primary-700"
-    >
-      切换 layout &orarr;
-    </button>
-  </span>
-</div>
-
-
-```shell
-npx blowfish-tools
-```  
-
-{{< list limit=2 >}}
-
-
+专注于高性能后端服务与 AI 应用开发，熟练掌握 Go、Python、C++、Java，擅长构建高可用分布式系统和 RAG / Agent 智能应用。[更多 →](/about/)
