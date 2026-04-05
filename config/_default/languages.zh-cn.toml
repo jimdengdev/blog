@@ -9,12 +9,12 @@ title = "Jim Deng"
   rtl = false
   dateFormat = "2006-01-02"
   logo = "img/favicon-96x96.png"
-  description = "一个强大、轻量级的 Hugo 主题。"
+  description = "个人博客, Agent开发, Golang"
 
 [params.author]
   name = "Jim Deng"
   image = "img/avatar.jpg"
-  headline = "大厂后台工程师 | AI应用开发从业者"
+  headline = "大厂后端 | AI应用开发"
   links = [
     { github = "https://github.com/jimdengdev" },
     { email = "mailto:dev@jimdeng.com" },

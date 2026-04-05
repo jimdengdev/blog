@@ -62,7 +62,7 @@ googleAnalytics = "G-PEDMYR1V0K"
 
     [[related.indices]]
         name = "date"
-        weight = 10
+        weight = 12
 
     [[related.indices]]
       applyFilter = false

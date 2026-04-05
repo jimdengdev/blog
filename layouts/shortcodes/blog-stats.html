@@ -1,0 +1,30 @@
+{{/* 博客统计 shortcode：动态计算文章数和总字数 */}}
+{{ $posts := where .Site.RegularPages "Section" "posts" }}
+{{ $totalWords := 0 }}
+{{ range $posts }}
+  {{ $totalWords = add $totalWords .WordCount }}
+{{ end }}
+
+<div class="flex justify-center items-center gap-2 -mt-4 mb-2 text-sm not-prose text-neutral-600 dark:text-neutral-400">
+  {{ partial "icon.html" "pencil" }}
+  {{ if eq .Site.Language.Lang "zh-cn" }}
+    <span><strong class="text-neutral-800 dark:text-neutral-200">{{ len $posts }}</strong> 篇文章</span>
+  {{ else }}
+    <span><strong class="text-neutral-800 dark:text-neutral-200">{{ len $posts }}</strong> articles</span>
+  {{ end }}
+  <span class="mx-1 text-neutral-400 dark:text-neutral-500">·</span>
+  {{ partial "icon.html" "book-open" }}
+  {{ if ge $totalWords 10000 }}
+    {{ if eq .Site.Language.Lang "zh-cn" }}
+      <span><strong class="text-neutral-800 dark:text-neutral-200">{{ div $totalWords 10000 }}.{{ mod (div $totalWords 1000) 10 }}w</strong> 字</span>
+    {{ else }}
+      <span><strong class="text-neutral-800 dark:text-neutral-200">{{ div $totalWords 10000 }}.{{ mod (div $totalWords 1000) 10 }}w</strong> words</span>
+    {{ end }}
+  {{ else }}
+    {{ if eq .Site.Language.Lang "zh-cn" }}
+      <span><strong class="text-neutral-800 dark:text-neutral-200">{{ $totalWords }}</strong> 字</span>
+    {{ else }}
+      <span><strong class="text-neutral-800 dark:text-neutral-200">{{ $totalWords }}</strong> words</span>
+    {{ end }}
+  {{ end }}
+</div>

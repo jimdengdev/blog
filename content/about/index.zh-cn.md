@@ -7,7 +7,7 @@ showReadingTime: false
 showWordCount: false
 showEdit: false
 showPagination: false
-showTableOfContents: true
+showTableOfContents: false
 showAuthor: false
 showBreadcrumbs: true
 showZenMode: false

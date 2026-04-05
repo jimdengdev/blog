@@ -6,7 +6,6 @@ authors: ["Jim Deng"]
 summary: "猫眼爬虫"             # 简单描述，会展示在主页，可被搜索
 weight:                 # 输入1可以顶置文章
 draft: false            # 是否为草稿
-comments: true          # 是否开启评论
 showToc: true           # 显示目录
 TocOpen: true           # 自动展开目录
 autonumbering: true     # 目录自动编号
