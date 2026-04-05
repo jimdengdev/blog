@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>N8n on Jim Deng</title>
+    <link>http://localhost:1313/zh-cn/tags/n8n/</link>
+    <description>Recent content in N8n on Jim Deng</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language>
+    <copyright>© 2026 Jim Deng</copyright>
+    <lastBuildDate>Sun, 09 Nov 2025 19:24:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/zh-cn/tags/n8n/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>一键生成高质量 AI 简报：n8n 工作流最佳实践</title>
+      <link>http://localhost:1313/zh-cn/posts/n8n-workflow-lecture/</link>
+      <pubDate>Sun, 09 Nov 2025 19:24:00 +0800</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/posts/n8n-workflow-lecture/</guid>
+      <description>一键生成高质量 AI 简报：n8n 工作流最佳实践</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/n8n-workflow-lecture/featured.jpg" />
+    </item>
+    
+  </channel>
+</rss>
